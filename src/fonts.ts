@@ -1,0 +1,11 @@
+// Fonts are bundled with the game so it works offline (and inside the Android app).
+import '@fontsource/patrick-hand/400.css'
+import '@fontsource/gochi-hand/400.css'
+import '@fontsource/caveat/500.css'
+import '@fontsource/caveat/700.css'
+import '@fontsource/marhey/500.css'
+import '@fontsource/marhey/700.css'
+import '@fontsource/aref-ruqaa/400.css'
+import '@fontsource/aref-ruqaa/700.css'
+import '@fontsource/baloo-bhaijaan-2/400.css'
+import '@fontsource/baloo-bhaijaan-2/600.css'
